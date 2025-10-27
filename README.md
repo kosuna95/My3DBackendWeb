@@ -1,0 +1,1 @@
+Descargar el proyecto entero, navegar por CMD con cd hasta la ruta de los archivos y desde ahí ejecutar el archivo build-and-run-java8.bat ; con ello se abrirá el CMD con el menú del proyecto y todas sus funcionalidades. 
