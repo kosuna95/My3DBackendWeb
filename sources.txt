@@ -1,0 +1,8 @@
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\ArticuloVariado.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\CurrencyConverter.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Figura3D.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Inventario.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Main.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Pokebola.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Producto.java
+C:\MiProject\tienda3d-java-java8src\tienda3d-java\src\com\trg\tienda3d\Utils.java
